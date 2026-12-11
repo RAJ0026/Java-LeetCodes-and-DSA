@@ -14,15 +14,18 @@ Explanation: Numbers in decreasing order from 5 are 5 4 3 2 1 0.
 Constraints:
 0 ≤ x ≤ 100
 */
+import java.util.Scanner;
 class While_Loop {
-    public static void main (String [] args)
-     {
+public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
         // code here
-        int x=3;
-        while (x >= 0)
-        {
-            System.out.print(x+" ");
-            x--;
-        }
+        int i=0;
+               while (i<=n)
+               {
+                   System.out.print(i+" ");
+                   i++;
+               }
     }
 }
